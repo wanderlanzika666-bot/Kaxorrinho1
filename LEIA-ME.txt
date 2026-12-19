@@ -1,0 +1,23 @@
+KAXORRINHO — Projeto Android
+
+O que contém:
+- Aplicativo Android simples com WebView e funcionamento offline.
+- Registro de plantões diurnos/noturnos.
+- Animais internados, pertences, checklist A-K, cirurgia, ocorrências e assinaturas.
+- Salvamento local no aparelho e histórico.
+- Geração de PDF usando a opção de impressão do Android.
+
+Como gerar o APK:
+1. Instale o Android Studio em um computador.
+2. Abra o Android Studio e escolha "Open".
+3. Selecione a pasta Kaxorrinho deste projeto (a pasta que contém settings.gradle).
+4. Aguarde o Gradle sincronizar. Se solicitado, instale Android SDK Platform 35 e Build Tools.
+5. No menu Build, escolha Build Bundle(s) / APK(s) > Build APK(s).
+6. O APK de teste será gerado em app/build/outputs/apk/debug/app-debug.apk.
+7. Transfira esse APK para o Android e permita a instalação de apps dessa fonte, se o aparelho solicitar.
+
+Observações:
+- Este pacote é o projeto-fonte, não um APK já compilado.
+- Os dados ficam armazenados localmente no aparelho e não são sincronizados entre celulares.
+- Faça cópias/relatórios PDF regularmente para evitar perda de registros.
+- O formulário é um apoio administrativo de passagem de plantão e não substitui prontuário clínico nem orientação do médico-veterinário.
